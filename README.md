@@ -22,19 +22,27 @@
 
 **Programming:** Python | SQL
 
-**Data Analytics:** EDA | Data Preprocessing | Excel
+**Data Analytics:** Pandas | NumPy | Exploratory Data Analysis (EDA) | Data Preprocessing
 
-**Machine Learning:** Regression | Classification | Decision Trees | Random Forest | Scikit-learn
+**Machine Learning:** Scikit-learn | Regression | Classification | Feature Engineering | Model Evaluation
 
-**Generative AI:** LangChain | Google Gemini | ChromaDB | RAG
+**Generative AI:** LangChain | Retrieval-Augmented Generation (RAG) | Google Gemini | ChromaDB
 
-**Time Series:** AR | ARIMA | SARIMA
-
-**Libraries:** Pandas | NumPy | Matplotlib | Seaborn | Streamlit
+**Time Series:** AR | ARIMA | SARIMA | Matplotlib | Seaborn
 
 ---
 
 # 📊 Featured Projects
+
+## Friday AI – Multi-Provider AI Assistant ⭐
+
+**Tech Stack:** Python | Streamlit | Google Gemini | Groq API | Ollama | REST APIs 
+
+  - Developed and deployed a multi-provider AI assistant integrating Google Gemini, Groq and locally hosted Ollama LLMs, enabling users to switch between cloud-based and local language models.
+
+🔗 **Live Demo:** https://om-raskar-friday-ai.streamlit.app/
+
+---
 
 ## 📄 RAG Document Reader ⭐
 
@@ -46,18 +54,6 @@
 - Fully deployed on Streamlit
 
 🔗 **Live Demo:** https://your-rag-app.streamlit.app/
-
----
-
-## 📈 Time Series Forecasting
-
-**Tech Stack:** ARIMA • SARIMA • Pandas • Streamlit
-
-- Retail Sales Forecasting
-- ARIMA & SARIMA Models
-- Interactive Streamlit Dashboard
-
-🔗 **Live Demo:** https://timeseriesanalysis-aigtzpx8sbgqc5n3aqkorj.streamlit.app/
 
 ---
 
