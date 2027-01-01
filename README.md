@@ -53,7 +53,7 @@
 - Semantic Search using Vector Embeddings
 - Fully deployed on Streamlit
 
-🔗 **Live Demo:** https://your-rag-app.streamlit.app/
+🔗 **Live Demo:** https://om-ragdocumentreader.streamlit.app/
 
 ---
 
