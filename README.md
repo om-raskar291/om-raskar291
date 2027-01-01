@@ -1,6 +1,6 @@
 # Hi, I'm Om Raskar 👋
 
-💼 Assistant Systems Engineer at TCS with **1.5+ years** of experience in Banking Domain Operations.
+💼 Assistant Systems Engineer at TCS with **1 year 8 months** of experience in Banking Domain Operations.
 
 🤖 Passionate about **Machine Learning, Retrieval-Augmented Generation (RAG), Time Series Forecasting, and MLOps**.
 
